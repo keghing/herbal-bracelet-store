@@ -1,0 +1,45 @@
+{
+  "products": [
+    {
+      "id": "qing-an-200",
+      "name": "清安 · 轻香款",
+      "price": 200,
+      "currency": "RM",
+      "material_name": "玻梨木中香 1.0",
+      "description": "淡淡药草香，适合第一次尝试药香珠的姐妹。日常戴去 office 也很 Ngam，不会太抢。",
+      "image_url": "/images/apple-product-bracelet.jpg"
+    },
+    {
+      "id": "ning-xin-268",
+      "name": "宁心 · 标准款",
+      "price": 268,
+      "currency": "RM",
+      "material_name": "草本熟化香珠",
+      "description": "香气更稳，忙完一整天闻到会慢慢沉下来。送自己或送妈妈都很 Standard。",
+      "image_url": "/images/apple-product-bracelet.jpg"
+    },
+    {
+      "id": "yun-yang-328",
+      "name": "蕴养 · 礼盒款",
+      "price": 328,
+      "currency": "RM",
+      "material_name": "药香珠配典藏收纳盒",
+      "description": "附高级收纳盒，打开就有仪式感。喜欢低调 luxury 的女生会觉得很 Steady。",
+      "image_url": "/images/apple-product-bracelet.jpg"
+    },
+    {
+      "id": "zhen-cang-368",
+      "name": "珍藏 · 深香款",
+      "price": 368,
+      "currency": "RM",
+      "material_name": "长时熟化 TCM 香珠",
+      "description": "香气层次更厚，越戴越顺。适合压力大、想要随身静心感的 30-45 岁女性。",
+      "image_url": "/images/apple-product-bracelet.jpg"
+    }
+  ],
+  "brand": {
+    "name": "卿宝阁",
+    "whatsapp_number": "60123456789",
+    "whatsapp_message": "你好，我想了解药香手串。请问现在还有现货吗？"
+  }
+}
