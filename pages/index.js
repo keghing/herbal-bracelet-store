@@ -165,7 +165,7 @@ function Hero({ whatsappUrl }) {
         transition={{ duration: 0.8 }}
       >
         <Image
-          src="/images/hero-macro-luxe.jpg"
+          src="/images/ig_0bf2c72abb9f60620169f31f960ae881918d2f57677642cbec.png"
           alt="阳光下的草本药香手串"
           fill
           priority
