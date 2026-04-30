@@ -7,7 +7,7 @@
       "currency": "RM",
       "material_name": "人参香 1.0",
       "description": "淡淡药草香，适合第一次尝试药香珠的姐妹。日常戴去 office 也很 Ngam，不会太抢。",
-      "image_url": "public/images/Gemini_Generated_Image_y2yvz6y2yvz6y2yv.png"
+      "image_url": "/images/Gemini_Generated_Image_y2yvz6y2yvz6y2yv.png"
     },
     {
       "id": "ning-xin-268",
@@ -16,12 +16,12 @@
       "currency": "RM",
       "material_name": "草本熟化香珠",
       "description": "香气更稳，忙完一整天闻到会慢慢沉下来。送自己或送妈妈都很 Standard。",
-      "image_url": "public/images/er-li-zhang1.png"
+      "image_url": "/images/er-li-zhang1.png"
     }
   ],
   "brand": {
     "name": "卿宝阁",
-    "whatsapp_number": "60123456789",
+    "whatsapp_number": "601165724134",
     "whatsapp_message": "你好，我想了解药香手串。请问现在还有现货吗？"
   }
 }

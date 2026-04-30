@@ -79,7 +79,7 @@ const faqs = [
 
 export default function Home() {
   const { products, brand } = data;
-  const [activeIndex, setActiveIndex] = useState(1);
+  const [activeIndex, setActiveIndex] = useState(0);
   const activeProduct = products[activeIndex];
   const originalPrice = activeProduct.price + 100;
 
