@@ -1,0 +1,60 @@
+{
+  "brand": {
+    "name": "卿宝阁",
+    "tagline": "草本药香手串 · 精选",
+    "whatsapp_number": "601165724134",
+    "whatsapp_message": "你好，我想了解药香手串。请问现在还有现货吗？"
+  },
+  "products": [
+    {
+      "id": "renshen",
+      "name": "清神 · 人参",
+      "mood": "清神",
+      "moods": ["清神"],
+      "herbType": "人参",
+      "materialName": "人参入香",
+      "price": 200,
+      "currency": "RM",
+      "available": true,
+      "description": "以人参入香，气息清透温润。初次接触药香珠的你，会喜欢它干净、不张扬的性格——日常佩戴、伏案或品茶时，都恰到好处。",
+      "images": [
+        "/images/人参/Gemini_Generated_Image_y2yvz6y2yvz6y2yv.png",
+        "/images/人参/Gemini_Generated_Image_v2oxrlv2oxrlv2ox.png",
+        "/images/人参/人参1.JPG"
+      ]
+    },
+    {
+      "id": "elizhang",
+      "name": "宁心 · 鹅梨张中香",
+      "mood": "宁心",
+      "moods": ["宁心"],
+      "herbType": "鹅梨张中香",
+      "materialName": "草本熟化香珠",
+      "price": 268,
+      "currency": "RM",
+      "available": true,
+      "description": "经时间熟化的草本香珠，香气沉稳内敛。忙碌一日之后靠近腕间，思绪也随之缓缓沉淀。送给自己或母亲，都是一份体面的心意。",
+      "images": [
+        "/images/鹅梨张中香/er-li-zhang1.png",
+        "/images/鹅梨张中香/ig_0bf2c72abb9f60620169f31f960ae881918d2f57677642cbec.png"
+      ]
+    },
+    {
+      "id": "heilongyan",
+      "name": "安神 · 黑龙滟",
+      "mood": "安神",
+      "moods": ["安神"],
+      "herbType": "黑龙涎",
+      "materialName": "黑龙涎复方香珠",
+      "price": 238,
+      "currency": "RM",
+      "available": true,
+      "description": "黑龙涎与黑参、黄精、石斛、地黄等多味相配，香气醇厚深沉，层次比清透系更为绵长。静置腕间时格外安定，适合夜里想让自己慢下来的时刻。",
+      "formula": "黑龙涎、黑参、黄精、石斛、地黄",
+      "images": [
+        "/images/黑龙滟/Gemini_Generated_Image_nc71o1nc71o1nc71.png",
+        "/images/黑龙滟/Gemini_Generated_Image_xli5kkxli5kkxli5.png"
+      ]
+    }
+  ]
+}

@@ -80,13 +80,13 @@ Filtering is client-side (React `useState`) over the full product list — trivi
 
 ## Visual Design System
 
-**Palette** (replaces all hardcoded greens/golds):
-- Background: warm off-white (soft, not stark `#fff`).
-- Text: near-black ink.
-- Accent: one muted, low-saturation warm taupe — used only for tags, links, and the CTA button. No gradients.
-- Card surfaces: white/near-white with a very soft shadow or hairline border.
+**Palette** (replaces all hardcoded greens/golds; full system in `DESIGN.md`):
+- Background: **pure gallery white** `oklch(1 0 0)` — not a warm off-white/cream (that warm-near-white ground is the AI "herbal apothecary" cliché to avoid; the product photography carries the warmth instead).
+- Text: near-black warm ink `oklch(0.22 0.008 50)`.
+- Accent: a single **herbal clay/terracotta** `oklch(0.51 0.12 38)` (deep enough to hold white text) — used only for the WhatsApp CTA, active links, and category tags (via a light `clay-tint`). No muddy taupe, no gradients. Herb/mood **filter chips are monochrome** (selected = ink fill); clay is reserved for the CTA per the "≤10%" rule.
+- Card surfaces: pure white, flat at rest, 1px hairline outline; a soft hover-lift shadow only on interaction.
 
-Concrete values chosen during implementation and centralized in `tailwind.config.js` `theme.extend.colors` (the config's current unused `charcoal/gold/champagne/mist` palette will be replaced with the real one, so config and JSX finally agree — today every color is a hardcoded hex).
+Concrete tokens are defined in `DESIGN.md` and centralized in `tailwind.config.js` `theme.extend.colors` (the config's current unused `charcoal/gold/champagne/mist` palette is replaced by these, so config and JSX finally agree — today every color is a hardcoded hex).
 
 **Typography:**
 - Drop `Cormorant Garamond` (it has **no CJK glyphs**, the likely reason it was never wired up).
